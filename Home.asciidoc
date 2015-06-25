@@ -1,0 +1,32 @@
+# 关于我
+个人简介：我叫胡柳青，南昌大学软件学院09级软件技术专业学生。2012年7月毕业，2012年1月起从事PHP软件开发工作。
+
+# 主要经历：
+* 2014年10月，只身前往上海开启新的职业生涯，当前在上海卓悠网络科技有限公司从事PHP开发工作。目前担任PHP工程师一职，主要负责[卓易开放平台](http://open.zhuoyi.com)付费接口开发
+
+* 2012年1月份转入PHP开发岗位，自学并从事Web开发工作
+
+* 2011年10在江西腾王科技有限公司从事游戏开发工作
+
+* 2007年入学南昌大学软件学院，08年10月休学入伍；10年12月退役，次年2月复学
+
+#技能：
+* 掌握PHP语言并开发工作
+* 掌握MySQL数据库DDL / DML语言
+* 掌握Web前端相关技术：JavaScript / CSS / HTML
+* 掌握面向对象及重构相关技术
+* 了解基本Web前端、Web后台、MySQL优化方法
+* 了解PHP、MySQL等安全问题
+* 了解Apache服务器配置、PHP配置相关知识
+
+#社交网络
+[StackOverflow](http://stackoverflow.com/users/1969039/liuqing-hu)
+
+#博客：
+* [github](http://huliuqing.github.io)
+* [点点](http://huliuqing.diandian.com)
+
+
+#联系我
+liuqing_hu@126.com
+
