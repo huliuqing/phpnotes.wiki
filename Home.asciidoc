@@ -10,7 +10,7 @@
 
 * 2007年入学南昌大学软件学院，08年10月休学入伍；10年12月退役，次年2月复学
 
-#技能：
+# 技能：
 * 掌握PHP语言并开发工作
 * 掌握MySQL数据库DDL / DML语言
 * 掌握Web前端相关技术：JavaScript / CSS / HTML
@@ -19,14 +19,14 @@
 * 了解PHP、MySQL等安全问题
 * 了解Apache服务器配置、PHP配置相关知识
 
-#社交网络
+# 社交网络
 [StackOverflow](http://stackoverflow.com/users/1969039/liuqing-hu)
 
-#博客：
+# 博客：
 * [github](http://huliuqing.github.io)
 * [点点](http://huliuqing.diandian.com)
 
 
-#联系我
+# 联系我
 liuqing_hu@126.com
 
